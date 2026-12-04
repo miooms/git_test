@@ -1,0 +1,22 @@
+Editing the ~/.gitmessage so any time I run git commit I am reminded with 
+teh seven rules , here the steps
+
+in your terminal run the command, 
+cat << 'EOF' > ~/.gitmessage
+
+# 1. Separate subject from body with a blank line
+# 2. Limit the subject line to 50 characters
+# 3. Capitalize the subject line
+# 4. Do not end the subject line with a period
+# 5. Use the imperative mood in the subject line
+# 6. Wrap the body at 72 characters
+# 7. Use the body to explain what and why vs. how
+EOF
+
+then configure git globally to load this file, 
+
+git config --global commit.template ~/.gitmessage
+
+this is it! now when you run your git commit command , your cursor while 
+start right where you need to type the subject line , and the comments in 
+the file remineds you the best practices!
